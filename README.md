@@ -64,6 +64,7 @@ DALL·E https://lnkd.in/dB3QNuNE
 Bing Create https://lnkd.in/db8A2c_n
 :câmera_de_vídeo: VIDEO
 Pictory https://pictory.ai
+videos.social https://videos.social/?utm_source=luigigabriel51-ia-resources&utm_medium=directory&utm_campaign=listing-wave-d
 HeyGen https://www.heygen.com
 NullfaceAI https://nullface.ai
 Invideo AI https://invideo.io
