@@ -68,6 +68,7 @@ HeyGen https://www.heygen.com
 NullfaceAI https://nullface.ai
 Invideo AI https://invideo.io
 Synthesia https://www.synthesia.io
+EraseClip https://eraseclip.com/
 :arte: DESIGN
 Looka https://looka.com
 Clipdrop https://clipdrop.co
